@@ -5266,16 +5266,16 @@
         },
         {
             "name": "rector/rector",
-            "version": "2.8.5",
+            "version": "2.9.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/rectorphp/rector.git",
-                "reference": "bf2982e3e2b8dfbcb43e5589fa301431cb1e479e"
+                "reference": "8a06053cae42915224f9357566162ccb1076001a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/rectorphp/rector/zipball/bf2982e3e2b8dfbcb43e5589fa301431cb1e479e",
-                "reference": "bf2982e3e2b8dfbcb43e5589fa301431cb1e479e",
+                "url": "https://api.github.com/repos/rectorphp/rector/zipball/8a06053cae42915224f9357566162ccb1076001a",
+                "reference": "8a06053cae42915224f9357566162ccb1076001a",
                 "shasum": ""
             },
             "require": {
@@ -5311,7 +5311,7 @@
             ],
             "support": {
                 "issues": "https://github.com/rectorphp/rector/issues",
-                "source": "https://github.com/rectorphp/rector/tree/2.8.5"
+                "source": "https://github.com/rectorphp/rector/tree/2.9.2"
             },
             "funding": [
                 {
@@ -5319,8 +5319,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-14T23:24:35+00:00",
-            "published-time": "2026-11-14T23:24:41+00:00"
+            "time": "2026-11-24T23:34:02+00:00",
+            "published-time": "2026-11-24T23:34:08+00:00"
         },
         {
             "name": "sebastian/cli-parser",
@@ -7547,23 +7547,23 @@
         },
         {
             "name": "whatwedo/php-coding-standard",
-            "version": "v2.0.0",
+            "version": "v2.0.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/whatwedo/PhpCodingStandard.git",
-                "reference": "abe0c451fb31ff2682fe79a495bdd972479565e7"
+                "reference": "14a178f47ccf883000f1932995fd932ea5a1c247"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/whatwedo/PhpCodingStandard/zipball/abe0c451fb31ff2682fe79a495bdd972479565e7",
-                "reference": "abe0c451fb31ff2682fe79a495bdd972479565e7",
+                "url": "https://api.github.com/repos/whatwedo/PhpCodingStandard/zipball/14a178f47ccf883000f1932995fd932ea5a1c247",
+                "reference": "14a178f47ccf883000f1932995fd932ea5a1c247",
                 "shasum": ""
             },
             "require": {
                 "kubawerlos/php-cs-fixer-custom-fixers": "~3.37.5",
                 "php": ">=8.2",
-                "slevomat/coding-standard": "~8.31.1",
-                "symplify/easy-coding-standard": "~13.3.7"
+                "slevomat/coding-standard": "~8.31.3",
+                "symplify/easy-coding-standard": "~13.3.23"
             },
             "type": "library",
             "autoload": {
@@ -7585,10 +7585,10 @@
             "homepage": "https://github.com/whatwedo/PhpCodingStandard",
             "support": {
                 "issues": "https://github.com/whatwedo/PhpCodingStandard/issues",
-                "source": "https://github.com/whatwedo/PhpCodingStandard/tree/v2.0.0"
+                "source": "https://github.com/whatwedo/PhpCodingStandard/tree/v2.0.1"
             },
-            "time": "2026-11-16T09:44:10+00:00",
-            "published-time": "2026-11-16T09:44:19+00:00"
+            "time": "2026-11-23T15:20:35+00:00",
+            "published-time": "2026-11-23T15:20:43+00:00"
         }
     ],
     "aliases": [],
